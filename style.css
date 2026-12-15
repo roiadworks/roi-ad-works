@@ -1,18 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 :root {
-  --black: #050505;
-  --black2: #0a0a0a;
-  --card: #101010;
-  --card2: #151515;
+  --black: #F8F5EA;
+  --black2: #FFFFFF;
+  --card: #FFFFFF;
+  --card2: #F8F5EA;
 
-  --gold: #d6ad52;
-  --gold2: #f0ca72;
-  --gold-dark: #9c742c;
+  --gold: #FFC700;
+  --gold2: #FFC700;
+  --gold-dark: #E5AA00;
 
-  --white: #ffffff;
-  --text: #eeeeee;
-  --muted: #a7a7a7;
-  --line: #292929;
-  --soft: #0d0d0d;
+  --white: #FFFFFF;
+  --text: #2C2058;
+  --muted: #514967;
+  --line: #E8E4DA;
+  --soft: #F8F5EA;
 
   --max: 1180px;
 }
@@ -27,7 +29,7 @@ html {
 
 body {
   margin: 0;
-  font-family: Manrope, Arial, sans-serif;
+  font-family: Montserrat, Arial, sans-serif;
   color: var(--text);
   background:
     radial-gradient(
@@ -59,7 +61,7 @@ a {
   z-index: 100;
   background: rgba(5, 5, 5, 0.92);
   backdrop-filter: blur(18px);
-  border-bottom: 1px solid #202020;
+  border-bottom: 1px solid #E8E4DA;
 }
 
 .nav {
@@ -75,7 +77,7 @@ a {
   gap: 10px;
   margin-right: auto;
 
-  color: white;
+  color: #2C2058;
   font-size: 20px;
   font-weight: 800;
 }
@@ -84,7 +86,6 @@ a {
     height: auto;
     display: block;
     object-fit: contain;
-}
 }
 
 
@@ -98,7 +99,7 @@ a {
   border: 1px solid rgba(214, 173, 82, 0.45);
   border-radius: 9px;
 
-  color: #050505;
+  color: #F8F5EA;
 
   background: linear-gradient(
     135deg,
@@ -116,7 +117,7 @@ a {
 }
 
 .nav-links a {
-  color: #bdbdbd;
+  color: #2C2058;
   font-size: 14px;
   font-weight: 600;
   transition: 0.2s ease;
@@ -142,11 +143,11 @@ a {
 
   background: linear-gradient(
     135deg,
-    #edc86e,
-    #bd8e36
+    #FFC700,
+    #FFC700
   );
 
-  color: #080808;
+  color: #2C2058;
 
   font-size: 14px;
   font-weight: 800;
@@ -161,8 +162,8 @@ a {
 
   background: linear-gradient(
     135deg,
-    #f5d783,
-    #d2a348
+    #FFD43B,
+    #FFD43B
   );
 
   box-shadow: 0 12px 35px rgba(214, 173, 82, 0.22);
@@ -175,12 +176,12 @@ a {
 .btn-ghost {
   background: transparent;
   color: var(--gold2);
-  border-color: #66542e;
+  border-color: #2C2058;
   box-shadow: none;
 }
 
 .btn-ghost:hover {
-  color: #050505;
+  color: #F8F5EA;
   background: var(--gold);
   border-color: var(--gold);
 }
@@ -248,7 +249,7 @@ a {
 .hero h1 {
   margin: 0;
 
-  color: white;
+  color: #2C2058;
 
   font-size: clamp(48px, 6vw, 78px);
 
@@ -268,7 +269,7 @@ a {
 
   margin: 25px 0;
 
-  color: #b5b5b5;
+  color: #514967;
 
   font-size: 18px;
 }
@@ -293,12 +294,12 @@ a {
 .platforms span {
   padding: 8px 13px;
 
-  border: 1px solid #34302a;
+  border: 1px solid #E8E4DA;
   border-radius: 100px;
 
   background: rgba(16, 16, 16, 0.8);
 
-  color: #bdb6a7;
+  color: #2C2058;
 
   font-size: 12px;
 }
@@ -312,7 +313,7 @@ a {
 
   padding: 30px;
 
-  border: 1px solid #373126;
+  border: 1px solid #E8E4DA;
   border-radius: 18px;
 
   background:
@@ -358,7 +359,7 @@ a {
 .hero-card h3 {
   margin: 12px 0 25px;
 
-  color: white;
+  color: #2C2058;
 
   font-size: 27px;
 
@@ -373,7 +374,7 @@ a {
 
   align-items: center;
 
-  border-top: 1px solid #2a2926;
+  border-top: 1px solid #E8E4DA;
 }
 
 .metric span {
@@ -385,11 +386,11 @@ a {
 .metric p {
   margin: 0;
 
-  color: #aaa69d;
+  color: #514967;
 }
 
 .metric b {
-  color: white;
+  color: #2C2058;
 }
 
 /* ==============================
@@ -399,15 +400,15 @@ a {
 .section {
   padding: 95px 0;
 
-  background: #0a0a0a;
+  background: #FFFFFF;
 }
 
 .section.soft {
-  background: #0d0d0d;
+  background: #F8F5EA;
 }
 
 .dark-section {
-  color: white;
+  color: #2C2058;
 
   background:
     radial-gradient(
@@ -415,7 +416,7 @@ a {
       rgba(214, 173, 82, 0.07),
       transparent 30%
     ),
-    #050505;
+    #F8F5EA;
 }
 
 .section-head {
@@ -433,7 +434,7 @@ a {
 .center h2 {
   margin: 7px 0;
 
-  color: white;
+  color: #2C2058;
 
   font-size: clamp(35px, 4vw, 52px);
 
@@ -444,7 +445,7 @@ a {
 
 .section-head p,
 .center p {
-  color: #9b9b9b;
+  color: #514967;
 }
 
 /* ==============================
@@ -454,7 +455,7 @@ a {
 .problem {
   padding: 90px 0;
 
-  background: #0d0d0d;
+  background: #F8F5EA;
 }
 
 .center {
@@ -482,7 +483,7 @@ a {
 .pain-grid article {
   padding: 30px;
 
-  background: #101010;
+  background: #FFFFFF;
 
   border-right: 1px solid var(--line);
 
@@ -494,7 +495,7 @@ a {
 }
 
 .pain-grid article:hover {
-  background: #15130f;
+  background: #FFF8D9;
 }
 
 .icon {
@@ -508,11 +509,11 @@ a {
 .pain-grid h3 {
   margin: 0 0 8px;
 
-  color: white;
+  color: #2C2058;
 }
 
 .pain-grid p {
-  color: #999;
+  color: #514967;
 
   font-size: 14px;
 }
@@ -535,14 +536,14 @@ a {
 
   padding: 30px;
 
-  border: 1px solid #292929;
+  border: 1px solid #E8E4DA;
   border-radius: 14px;
 
   background:
     linear-gradient(
       145deg,
-      #121212,
-      #0b0b0b
+      #FFFFFF,
+      #FFFFFF
     );
 
   transition: 0.25s ease;
@@ -551,7 +552,7 @@ a {
 .service-grid article:hover {
   transform: translateY(-5px);
 
-  border-color: #7e6738;
+  border-color: #FFC700;
 
   box-shadow: 0 18px 45px rgba(214, 173, 82, 0.07);
 }
@@ -566,7 +567,7 @@ a {
 .service-grid h3 {
   margin: 30px 0 12px;
 
-  color: white;
+  color: #2C2058;
 
   font-size: 21px;
 }
@@ -574,7 +575,7 @@ a {
 .service-grid p {
   margin: 0;
 
-  color: #9d9d9d;
+  color: #514967;
 
   font-size: 14px;
 }
@@ -621,12 +622,12 @@ a {
 .industry-wrap span {
   padding: 11px 16px;
 
-  border: 1px solid #303030;
+  border: 1px solid #E8E4DA;
   border-radius: 7px;
 
-  background: #101010;
+  background: #FFFFFF;
 
-  color: #b7b7b7;
+  color: #514967;
 
   transition: 0.2s;
 }
@@ -651,10 +652,10 @@ a {
 .steps article {
   padding: 27px 20px;
 
-  border: 1px solid #292929;
+  border: 1px solid #E8E4DA;
   border-radius: 12px;
 
-  background: #101010;
+  background: #FFFFFF;
 
   transition: 0.25s ease;
 }
@@ -662,7 +663,7 @@ a {
 .steps article:hover {
   transform: translateY(-3px);
 
-  border-color: #67542f;
+  border-color: #FFC700;
 }
 
 .steps b {
@@ -674,11 +675,11 @@ a {
 .steps h3 {
   margin: 17px 0 8px;
 
-  color: white;
+  color: #2C2058;
 }
 
 .steps p {
-  color: #999;
+  color: #514967;
 
   font-size: 13px;
 }
@@ -699,15 +700,15 @@ a {
 .about-copy {
   padding: 35px;
 
-  border: 1px solid #292929;
+  border: 1px solid #E8E4DA;
   border-radius: 14px;
 
-  background: #101010;
+  background: #FFFFFF;
 }
 
 .about-copy p,
 .about-copy li {
-  color: #a7a7a7;
+  color: #514967;
 }
 
 .about-copy b {
@@ -729,7 +730,7 @@ a {
       rgba(214, 173, 82, 0.08),
       transparent 30%
     ),
-    #050505;
+    #F8F5EA;
 }
 
 .contact-grid {
@@ -759,10 +760,10 @@ a {
 .lead-form {
   padding: 30px;
 
-  border: 1px solid #373126;
+  border: 1px solid #E8E4DA;
   border-radius: 15px;
 
-  background: #101010;
+  background: #FFFFFF;
 }
 
 .lead-form label {
@@ -770,7 +771,7 @@ a {
 
   margin-bottom: 15px;
 
-  color: #c4c4c4;
+  color: #2C2058;
 
   font-size: 13px;
   font-weight: 700;
@@ -786,14 +787,14 @@ a {
   margin-top: 7px;
   padding: 13px;
 
-  border: 1px solid #303030;
+  border: 1px solid #E8E4DA;
   border-radius: 7px;
 
   outline: none;
 
-  background: #080808;
+  background: #2C2058;
 
-  color: white;
+  color: #2C2058;
 
   font: inherit;
 }
@@ -822,7 +823,7 @@ a {
 
   margin-top: 12px;
 
-  color: #777;
+  color: #514967;
 }
 
 /* ==============================
@@ -832,9 +833,9 @@ a {
 footer {
   padding: 55px 0 25px;
 
-  border-top: 1px solid #242424;
+  border-top: 1px solid #E8E4DA;
 
-  background: #030303;
+  background: #FFFFFF;
 }
 
 .footer-grid {
@@ -846,7 +847,7 @@ footer {
 
 .footer-grid p,
 .footer-grid a {
-  color: #888;
+  color: #514967;
 
   font-size: 13px;
 }
@@ -862,16 +863,16 @@ footer {
 }
 
 .footer-grid b {
-  color: white;
+  color: #2C2058;
 }
 
 .copyright {
   margin-top: 35px;
   padding-top: 20px;
 
-  border-top: 1px solid #202020;
+  border-top: 1px solid #E8E4DA;
 
-  color: #666;
+  color: #514967;
 
   font-size: 12px;
 }
@@ -983,9 +984,9 @@ footer {
 
     z-index: 200;
 
-    background: #050505;
+    background: #F8F5EA;
 
-    border-top: 1px solid #292929;
+    border-top: 1px solid #E8E4DA;
   }
 
   .mobile-cta a {
@@ -993,7 +994,7 @@ footer {
 
     text-align: center;
 
-    color: white;
+    color: #2C2058;
 
     font-size: 12px;
     font-weight: 800;
@@ -1002,10 +1003,38 @@ footer {
   .mobile-cta a:last-child {
     background: linear-gradient(
       135deg,
-      #e3bb5e,
-      #ad7e2e
+      #FFC700,
+      #FFC700
     );
 
-    color: #050505;
+    color: #F8F5EA;
   }
+}
+/* ROI Ad Works — light theme refinements */
+body { background: #F8F5EA; }
+.header { background: #FFFFFF; backdrop-filter: none; }
+.nav-links a:hover, .footer-grid a:hover { color: #2C2058; text-decoration: underline; text-decoration-color: #FFC700; text-underline-offset: 4px; }
+.hero { background: #F8F5EA; }
+.hero-glow, .hero-card::before { display: none; }
+.hero h1 span { color: #2C2058; text-shadow: none; text-decoration: underline; text-decoration-color: #FFC700; text-decoration-thickness: 0.12em; text-underline-offset: 0.12em; }
+.eyebrow, .eyebrow.dark, .mini-label, .metric span, .icon, .service-grid span, .steps b { color: #2C2058; }
+.btn, .btn:hover { background: #FFC700; color: #2C2058; border-color: #FFC700; box-shadow: none; }
+.btn:hover { background: #FFD43B; }
+.btn-ghost, .header .btn { background: #2C2058; color: #FFFFFF; border-color: #2C2058; }
+.btn-ghost:hover, .header .btn:hover { background: #443575; color: #FFFFFF; border-color: #443575; }
+.brand-mark { background: #FFC700; color: #2C2058; box-shadow: none; }
+.platforms span { background: #FFFFFF; }
+.hero-card { background: #FFFFFF; box-shadow: 0 12px 35px rgba(44,32,88,.08); }
+.dark-section, .cta-section { background: #F8F5EA; color: #2C2058; }
+.service-grid article { background: #FFFFFF; }
+.industry-wrap span:hover, .about-copy b, .direct-contact a { color: #2C2058; }
+.direct-contact a { text-decoration: underline; }
+.lead-form input, .lead-form select, .lead-form textarea { background: #FFFFFF; color: #2C2058; border-color: #B8B1C3; }
+.lead-form input:focus, .lead-form select:focus, .lead-form textarea:focus { border-color: #2C2058; box-shadow: 0 0 0 3px rgba(44,32,88,.12); }
+:focus-visible { outline: 2px solid #2C2058; outline-offset: 3px; }
+@media (max-width: 560px) {
+  body { padding-bottom: 55px; }
+  .mobile-cta { background: #2C2058; }
+  .mobile-cta a { color: #FFFFFF; }
+  .mobile-cta a:last-child { background: #FFC700; color: #2C2058; }
 }
