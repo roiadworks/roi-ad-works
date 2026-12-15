@@ -23,6 +23,33 @@
     @media (max-width: 1150px) { .header .nav { width: calc(100% - 40px); gap: 18px; } .header .nav-links { gap: 14px; } .header .nav-links a { font-size: 14px; } }
     @media (max-width: 900px) { .header .nav { min-height: 76px; } }
     @media (max-width: 560px) { .header .nav { width: calc(100% - 28px); min-height: 68px; } }
+
+    .header .nav { gap: 20px; min-height: 90px; }
+    .header .nav-links { display: flex; gap: clamp(12px, 1.5vw, 24px); }
+    .header .nav-links a, .services-menu summary { font-size: 15px; font-weight: 600; white-space: nowrap; }
+    .header .brand-wordmark { font-size: clamp(23px, 2vw, 32px); }
+    .services-menu { position: relative; color: #2C2058; }
+    .services-menu summary { display: flex; align-items: center; gap: 9px; cursor: pointer; list-style: none; padding: 14px 0; }
+    .services-menu summary::-webkit-details-marker { display: none; }
+    .nav-chevron { width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-top: -4px; }
+    .services-menu[open] .nav-chevron { transform: rotate(225deg); margin-top: 4px; }
+    .services-dropdown { position: absolute; top: 100%; left: 0; width: 330px; padding: 12px; background: #fff; border: 1px solid #E8E4DA; border-top: 3px solid #FFC700; box-shadow: 0 12px 30px rgba(44,32,88,.12); z-index: 20; }
+    .header .services-dropdown a { display: block; padding: 12px 15px; white-space: normal; }
+    .header .services-dropdown a:hover { background: #F8F5EA; }
+    .header-phone { display: inline-flex; align-items: center; gap: 7px; }
+    .header .nav-links .header-growth { color: #fff; background: #2C2058; padding: 13px 17px; font-size: 14px; display: inline-flex; gap: 8px; }
+    .header .nav-links .header-growth:hover { color: #fff; background: #443575; text-decoration: none; }
+    .menu-toggle { display: none; border: 1px solid #2C2058; background: #fff; color: #2C2058; padding: 9px 13px; border-radius: 4px; font: inherit; cursor: pointer; }
+    main section[id], .service-grid article[id] { scroll-margin-top: 110px; }
+    @media (max-width: 1150px) {
+      .header .nav { min-height: 76px; flex-wrap: wrap; gap: 0; padding: 12px 0; }
+      .menu-toggle { display: block; }
+      .header .nav-links { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 0; max-height: 70vh; overflow-y: auto; }
+      .header .nav-links.is-open { display: flex; }
+      .header .nav-links > a { padding: 12px 0; }
+      .services-dropdown { position: static; width: 100%; box-shadow: none; }
+      .header .nav-links .header-growth { align-self: flex-start; margin-top: 8px; white-space: normal; }
+    }
   </style>
 </head>
 <body>
@@ -31,14 +58,26 @@
       <a href="#home" class="brand" aria-label="ROI Ad Works home">
     <span class="brand-wordmark">ROI AD WORKS<span class="brand-dot" aria-hidden="true">.</span></span>
 </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#services">Services</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+      <nav class="nav-links" id="main-nav" aria-label="Main navigation">
+        <details class="services-menu">
+          <summary>Services <span aria-hidden="true" class="nav-chevron"></span></summary>
+          <div class="services-dropdown">
+            <a href="#google-ads">Google Ads</a>
+            <a href="#meta-ads">Meta Ads</a>
+            <a href="#seo">Search Engine Optimization (SEO)</a>
+            <a href="#lead-generation">Lead Generation</a>
+            <a href="#ecommerce-growth">E-commerce Growth</a>
+            <a href="#tracking-analytics">Tracking &amp; Analytics</a>
+            <a href="#website-funnel">Website &amp; Funnel Analysis</a>
+          </div>
+        </details>
         <a href="#industries">Industries</a>
         <a href="#process">Process</a>
-        <a href="#about">About</a>
-        <a href="#faq">FAQ</a>
+        <a href="#about">About Us</a>
+        <a class="header-phone" href="tel:+919120008557"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 2h3l1.5 5-2.4 2.4a15 15 0 0 0 5.9 5.9L17 13l5 1.5v3c0 2.5-2 4.5-4.5 4.5C9 22 2 15 2 6.5 2 4 4 2 6.6 2z"/></svg> +91 91200 08557</a>
+        <a class="btn btn-small header-growth" href="#contact">Let's Grow Your Business <span aria-hidden="true">↗</span></a>
       </nav>
-      <a class="btn btn-small" href="#contact">Discuss Your Project</a>
     </div>
   </header>
 
@@ -115,13 +154,13 @@
         <p>From paid advertising and SEO to analytics and conversion optimization, we build strategies focused on one thing: measurable business growth.</p>
         </div>
         <div class="service-grid">
-          <article><span>01</span><h3>Google Ads</h3><p>Search, Shopping, Performance Max and remarketing campaigns built to capture high-intent demand, generate qualified leads and drive profitable sales.</p></article>
-<article><span>02</span><h3>Meta Ads</h3><p>Conversion-focused Facebook and Instagram campaigns designed to generate demand, acquire customers and scale what performs.</p></article>
-<article><span>03</span><h3>Lead Generation</h3><p>Full-funnel lead generation strategies focused on attracting qualified prospects — not just increasing lead volume.</p></article>
-<article><span>04</span><h3>E-commerce Growth</h3><p>Performance marketing strategies combining paid media, product optimization and remarketing to increase online sales and ROAS.</p></article>
-<article><span>05</span><h3>SEO</h3><p>Data-driven SEO covering technical SEO, on-page optimization, keyword targeting and content strategy to grow organic visibility, traffic and qualified leads.</p></article>
-<article><span>06</span><h3>Tracking &amp; Analytics</h3><p>Accurate conversion tracking, GA4 and campaign measurement so every optimization decision is backed by reliable business data.</p></article>
-<article><span>07</span><h3>Website &amp; Funnel Analysis</h3><p>Identify conversion leaks across landing pages, offers and customer journeys to turn more of your existing traffic into leads and sales.</p></article>
+          <article id="google-ads"><span>01</span><h3>Google Ads</h3><p>Search, Shopping, Performance Max and remarketing campaigns built to capture high-intent demand, generate qualified leads and drive profitable sales.</p></article>
+<article id="meta-ads"><span>02</span><h3>Meta Ads</h3><p>Conversion-focused Facebook and Instagram campaigns designed to generate demand, acquire customers and scale what performs.</p></article>
+<article id="lead-generation"><span>03</span><h3>Lead Generation</h3><p>Full-funnel lead generation strategies focused on attracting qualified prospects — not just increasing lead volume.</p></article>
+<article id="ecommerce-growth"><span>04</span><h3>E-commerce Growth</h3><p>Performance marketing strategies combining paid media, product optimization and remarketing to increase online sales and ROAS.</p></article>
+<article id="seo"><span>05</span><h3>SEO</h3><p>Data-driven SEO covering technical SEO, on-page optimization, keyword targeting and content strategy to grow organic visibility, traffic and qualified leads.</p></article>
+<article id="tracking-analytics"><span>06</span><h3>Tracking &amp; Analytics</h3><p>Accurate conversion tracking, GA4 and campaign measurement so every optimization decision is backed by reliable business data.</p></article>
+<article id="website-funnel"><span>07</span><h3>Website &amp; Funnel Analysis</h3><p>Identify conversion leaks across landing pages, offers and customer journeys to turn more of your existing traffic into leads and sales.</p></article>
         </div>
       </div>
     </section>
@@ -242,7 +281,7 @@
     <div class="container footer-grid">
       <div><a href="#home" class="brand"><span class="brand-mark">R</span><span>ROI AD WORKS</span></a><p>Performance marketing built around ROI.</p></div>
       <div><b>Contact</b><a href="tel:+919120008557">+91 91200 08557</a><a href="mailto:contactroiadworks@gmail.com">contactroiadworks@gmail.com</a></div>
-      <div><b>Navigate</b><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Marketing Audit</a></div>
+      <div><b>Navigate</b><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Marketing Audit</a><a href="#faq">FAQ</a></div>
     </div>
     <div class="container copyright">© <span id="year"></span> ROI Ad Works. All rights reserved.</div>
   </footer>
@@ -252,5 +291,22 @@
     <a href="#contact">Request Audit →</a>
   </div>
   <script src="script.js"></script>
+  <script>
+    (() => {
+      const menu = document.querySelector('.services-menu');
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('main-nav');
+      const desktop = window.matchMedia('(min-width: 1151px) and (hover: hover)');
+      const closeNav = () => { menu.open = false; nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); };
+      toggle.addEventListener('click', () => { const open = nav.classList.toggle('is-open'); toggle.setAttribute('aria-expanded', String(open)); if (!open) menu.open = false; });
+      menu.addEventListener('mouseenter', () => { if (desktop.matches) menu.open = true; });
+      menu.addEventListener('mouseleave', () => { if (desktop.matches && !menu.contains(document.activeElement)) menu.open = false; });
+      menu.addEventListener('focusout', e => { if (!menu.contains(e.relatedTarget)) menu.open = false; });
+      nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+      document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; if (!nav.contains(e.target) && !toggle.contains(e.target)) closeNav(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (menu.open) { menu.open = false; menu.querySelector('summary').focus(); } else if (nav.classList.contains('is-open')) { closeNav(); toggle.focus(); } } });
+    })();
+  </script>
+
 </body>
 </html>
